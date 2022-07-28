@@ -1,5 +1,4 @@
-# Légende
-## Sentiers, chemins, pistes agricoles et forestières type IGN
+## Sentiers
 
 
 ### Sentier (`highway=path`) :
@@ -9,10 +8,10 @@
 | **Accès « non ou privé »**<br>- Traits rouge-marron                    | ![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/path-access.jpg) |
 
 
-## Difficulté et visibilité des sentiers :
+### Difficulté et visibilité des sentiers :
 Ces deux paramètres se combinent jusqu’à un certain zoom. Au zoom 18 (50 m) la visibilité est désactivée, il ne reste plus que la difficulté qui est affichée.
 
-### Couleur selon la difficulté « Échelle CAS » (`sac_scale=*`) :
+#### Couleur selon la difficulté « Échelle CAS » (`sac_scale=*`) :
 - T1 noir discontinu
 - T2 rose discontinu
 - T3 rose continu
@@ -20,12 +19,14 @@ Ces deux paramètres se combinent jusqu’à un certain zoom. Au zoom 18 (50 m) 
 - T5 violet continu
 - T6 violet pointillé allongé
 
-### Visibilité du sentier (`trail_visibility=*`) :
+#### Visibilité du sentier (`trail_visibility=*`) :
 - Mauvais (`bad`) : pointillé
 - Horrible (`horrible`) : pointillés plus espacés
 - Non (`no`) : pointillé très espacés
 
 ![](jpg/Légende-FR.jpg)
+
+## Chemins, pistes agricoles et forestières type IGN
 
 ### Chemin/Chemin agricole/piste forestière (`highway=track`) :
 #### Grades 1 et 2 (`tracktype=grade1`/`grade2`)
