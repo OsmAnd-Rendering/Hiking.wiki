@@ -48,7 +48,7 @@ Ce qui a changé:
 - Symboles de l’occupation du sol (shader)
 - POI pré-activé
 
-## POI pré-activé :
+### POI pré-activé :
 - [x] **Violet** : alimentaire (supérette, supermarché, boucherie, boulangerie, etc.)
 - [x] **Orange** : loisirs (restaurant, bar, café, etc.)
 - [x] **Bleu** : utilitaire (poste, police, parking)
@@ -58,7 +58,7 @@ Ce qui a changé:
 - [x] **Marron** : hygiène (toilette et douche publique)
 - [x] **Blanc** : pendant la rando (refuges, abris, cabanes, gîtes étapes, hôtels, point de vue, panneaux d’information, etc.)
 
-## Occupation du sol :
+### Occupation du sol :
 - Couleur changée (bois, prairie, broussailles, pâturages, etc.)
 - Image Zone rocheuses plus foncé (shader)
 - Image pierrier plus foncé (shader)
@@ -66,7 +66,7 @@ Ce qui a changé:
 - Couleur des surfaces des villes/villages/hameaux plus claire
 - Symboles (shader)
 
-## Courbe de niveau :
+### Courbe de niveau :
 - Épaisseur des traits réduits au zoom 11-12-13
 - Couleur corrigée pour le marron clair
 - Couleur ajoutée (orange et noir)
@@ -74,7 +74,7 @@ Ce qui a changé:
 - Réglage « Rando » supplémentaire pour l’épaisseur (type IGN France)
 - Suppression de petits traits inutiles
 
-## Texte :
+### Texte :
 - Texte marron plus grand et fin ainsi qu’un halo blanc peu opaque pour les montagnes, crêtes et couloirs
 - Texte vert plus grand et fin ainsi qu’un halo blanc peu opaque pour les vallées et gorges
 - Taille du texte des villages, hameaux, lieux-dits adaptés en fonction du zoom
@@ -84,7 +84,7 @@ Ce qui a changé:
 - Texte des routes principales, secondaires, tertiaires plus petit et adapté selon le zoom
 - Texte arrêts de bus/trains à partir d’un certain zoom
 
-## Icône :
+### Icône :
 - Tour
 - Antenne radio 
 - Éolienne
@@ -93,10 +93,10 @@ Ce qui a changé:
 - Parking
 - POI (couleurs selon la catégorie)
 
-## Itinéraire :
+### Itinéraire :
 - Couleur opaque pour les itinéraires basés sur les symboles OSMC
 
-# Ordre d'affichage selon le zoom :
+## Ordre d'affichage selon le zoom :
 - **Zoom 7** – 100 km
   - Régions
 - **Zoom 10** – 10 km
