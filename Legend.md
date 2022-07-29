@@ -26,14 +26,14 @@ Ces deux paramètres se combinent jusqu’à un certain zoom. Au zoom 18 (50 m) 
 
 ![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/Légende-FR.jpg)
 
-### Chemin/Chemin agricole/piste forestière (`highway=track`) :
-#### Grades 1 et 2 (`tracktype=grade1`/`grade2`)
+## Chemin/Chemin agricole/piste forestière (`highway=track`) :
+### Grades 1 et 2 (`tracktype=grade1`/`grade2`)
 | Légende                                                                                                         | Apparence                       |
 |-----------------------------------------------------------------------------------------------------------------|:-------------------------------:|
 | **Normal**<br>- Trait blanc plein avec traitillé noir sur les côtés | ![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/tracktype-1-2.jpg)                                              |
 | **Accès « non ou privé »** (`acces=private`/`no`)<br>- Traits rouge-marron | ![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/track-1-2-access.jpg)                                           |
 
-#### Grades 3, 4 et 5 (`tracktype=grade3`/`grade4`/`grade5`)
+### Grades 3, 4 et 5 (`tracktype=grade3`/`grade4`/`grade5`)
 | Légende                                                                                                         | Apparence                       |
 |-----------------------------------------------------------------------------------------------------------------|:-------------------------------:|
 | **Normal**<br>- Trait noir plein | ![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/tracktype-3-4-5.jpg)                                                                                      |
