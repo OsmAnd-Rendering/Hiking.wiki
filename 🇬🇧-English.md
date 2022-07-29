@@ -1,4 +1,4 @@
- Styling improvements over OsmAnd's Topo
+# Styling improvements over OsmAnd's Topo
 
 ## In short
 
@@ -98,7 +98,7 @@ What has changed:
 ### Itinerary :
 - Opaque color for routes based on OSMC symbols
 
-# Display order according to zoom:
+## Display order according to zoom:
 - **Zoom 7** - 100 km
   - Regions
 - **Zoom 10** - 10 km
