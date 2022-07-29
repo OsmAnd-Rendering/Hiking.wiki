@@ -1,3 +1,5 @@
+## Welcome to the Hiking wiki!
+
 ### 🇬🇧 English
 - [Styling improvements](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Styling-improvements-over-OsmAnd's-Topo)<br>
 - [Legend](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Legend)<br>
