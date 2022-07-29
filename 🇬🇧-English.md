@@ -50,7 +50,7 @@ What has changed:
 - Symbols of land use (shader)
 - POI pre-activated
 
-## POI pre-activated:
+### POI pre-activated:
 - [x] ** Violet **: food (mini-market, supermarket, butcher, bakery, etc.)
 - [x] ** Orange **: leisure activities (restaurant, bar, café, etc.)
 - [x] ** Blue **: utility (post office, police, parking)
@@ -60,7 +60,7 @@ What has changed:
 - [x] ** Brown **: hygiene (public toilet and shower)
 - [x] ** White **: during the hike (refuges, shelters, cabins, lodges, hotels, viewpoint, information panels, etc.)
 
-## Land use :
+### Land use :
 - Color changed (wood, meadow, brush, pasture, etc.)
 - Darker rocky area image (shader)
 - Darker scree image (shader)
@@ -68,7 +68,7 @@ What has changed:
 - Color of the surfaces of towns / villages / hamlets lighter
 - Symbols (shader)
 
-## Contour :
+### Contour :
 - Line thickness reduced when zoomed 11-12-13
 - Corrected color for light brown
 - Color added (orange and black)
@@ -76,7 +76,7 @@ What has changed:
 - Additional "H" adjustment for the thickness (type IGN France)
 - Removal of unnecessary small lines
 
-## Text:
+### Text:
 - Larger and thinner brown text as well as a slightly opaque white halo for mountains, ridges and corridors
 - Bigger and thinner green text as well as a slightly opaque white halo for valleys and gorges
 - Text size of villages, hamlets, localities adapted according to the zoom
@@ -86,7 +86,7 @@ What has changed:
 - Text of the main, secondary, tertiary roads smaller and adapted according to the zoom
 - Text bus / train stops from a certain zoom
 
-## Icon:
+### Icon:
 - Tower
 - Radio antenna
 - Wind turbine
@@ -95,7 +95,7 @@ What has changed:
 - Car park
 - POI (colors depending on the category)
 
-## Itinerary :
+### Itinerary :
 - Opaque color for routes based on OSMC symbols
 
 # Display order according to zoom:
