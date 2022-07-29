@@ -5,8 +5,8 @@ Welcome to the Hiking wiki!
 [Legend](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Legend)<br>
 [Download and Install](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Download-and-Install)<br>
 # 🇫🇷 Français
+[Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/L%C3%A9gende)
+[Améliorations du style par rapport à Topo d’OsmAnd](https://github.com/OsmAnd-Rendering/Hiking/wiki/Am%C3%A9liorations-du-style-par-rapport-%C3%A0-Topo-d%E2%80%99OsmAnd)
+[Téléchargement et Installation](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Fran%C3%A7ais-T%C3%A9l%C3%A9chargement-et-Installation)
+[Installation](https://github.com/OsmAnd-Rendering/Hiking/wiki/Installation)
 # 🇪🇸 Español
-1. [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/L%C3%A9gende)
-1. [Améliorations du style par rapport à Topo d’OsmAnd](https://github.com/OsmAnd-Rendering/Hiking/wiki/Am%C3%A9liorations-du-style-par-rapport-%C3%A0-Topo-d%E2%80%99OsmAnd)
-1. [Téléchargement](https://github.com/OsmAnd-Rendering/Hiking/wiki/T%C3%A9l%C3%A9chargement)
-1. [Installation](https://github.com/OsmAnd-Rendering/Hiking/wiki/Installation)
