@@ -1,7 +1,7 @@
 Welcome to the Hiking wiki!
 
 # 🇬🇧 English
-[Styling improvements over OsmAnd's Topo](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-styling-improvements-over-osmands-topo)<br>
+[Styling improvements over OsmAnd's Topo](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Styling-improvements-over-OsmAnd's-Topo)<br>
 [Legend](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Legend)<br>
 [Download and Install](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Download-and-Install)<br>
 # 🇫🇷 Français
