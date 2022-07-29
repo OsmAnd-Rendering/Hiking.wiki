@@ -1,6 +1,6 @@
 Welcome to the Hiking wiki!
 
-# 🇬🇧 English
+# 🇬🇧 [English](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English)
 # 🇫🇷 Français
 # 🇪🇸 Español
 1. [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/L%C3%A9gende)
