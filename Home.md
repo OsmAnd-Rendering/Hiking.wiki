@@ -8,7 +8,7 @@
 
 ### 🇫🇷 Français
 - [Améliorations du style](https://github.com/OsmAnd-Rendering/Hiking/wiki/Améliorations-du-style-par-rapport-à-Topo-d'OsmAnd)<br>
-- [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/Légende)<br>
+- [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Fran%C3%A7ais-L%C3%A9gende)<br>
 - [Téléchargement et Installation](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Français-Téléchargement-et-Installation)<br>
 
 ### 🇪🇸 Español
