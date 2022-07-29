@@ -1,4 +1,4 @@
-# Styling improvements over OsmAnd's Topo
+ Styling improvements over OsmAnd's Topo
 
 ## In short
 
