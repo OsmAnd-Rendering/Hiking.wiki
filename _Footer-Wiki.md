@@ -1,4 +1,4 @@
-# Wiki
+## Wiki
 
 ### 🇬🇧 English
 - [Styling improvements](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Styling-improvements-over-OsmAnd's-Topo)<br>
