@@ -1,4 +1,4 @@
-# Styling improvements over OsmAnd's Topo
+##  Styling improvements over OsmAnd's Topo
 
 ## In short
 
@@ -149,7 +149,7 @@ What has changed:
 
 
 
-# Legend
+## Legend
 
 ## Sentiers, chemins, pistes agricoles et forestières type IGN
 
@@ -199,7 +199,7 @@ Ces deux paramètres se combinent jusqu’à un certain zoom. Au zoom 18 (50 m) 
 
 
 
-# Download and Install 
+## Download and Install 
 
 ---
 
