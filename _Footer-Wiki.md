@@ -11,4 +11,3 @@
 
 
 ### 🇪🇸 Español
-- [Descargar e Instalar](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AA%F0%9F%87%B8-Espa%C3%B1ol-Descargar-e-Instalar)
