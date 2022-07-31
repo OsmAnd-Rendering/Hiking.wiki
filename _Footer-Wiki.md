@@ -1,14 +1,13 @@
 ## Wiki
 
-### 🇬🇧 English
-- [Styling improvements](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Styling-improvements-over-OsmAnd's-Topo)<br>
-- [Legend](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AC%F0%9F%87%A7-English-Legend)<br>
+### [EN] English
+- [Styling improvements](https://github.com/OsmAnd-Rendering/Hiking/wiki/EN-English-Styling-improvements-over-OsmAnd's-Topo)<br>
+- [Legend](https://github.com/OsmAnd-Rendering/Hiking/wiki/EN-English-Legend)<br>
 
 
-### 🇫🇷 Français
-- [Améliorations du style](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Fran%C3%A7ais-Am%C3%A9liorations-du-style-par-rapport-%C3%A0-Topo-d%E2%80%99OsmAnd)<br>
-- [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AB%F0%9F%87%B7-Fran%C3%A7ais-L%C3%A9gende)<br>
+### [FR] Français
+- [Améliorations du style](https://github.com/OsmAnd-Rendering/Hiking/wiki/FR-Fran%C3%A7ais-Am%C3%A9liorations-du-style-par-rapport-%C3%A0-Topo-d%E2%80%99OsmAnd)<br>
+- [Légende](https://github.com/OsmAnd-Rendering/Hiking/wiki/FR-Fran%C3%A7ais-L%C3%A9gende)<br>
 
 
-### 🇪🇸 Español
-- [Descargar e Instalar](https://github.com/OsmAnd-Rendering/Hiking/wiki/%F0%9F%87%AA%F0%9F%87%B8-Espa%C3%B1ol-Descargar-e-Instalar)
+### [ES] Español
