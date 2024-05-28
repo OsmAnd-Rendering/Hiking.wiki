@@ -24,7 +24,7 @@ Ces deux paramètres se combinent jusqu’à un certain zoom. Au zoom 18 (50 m) 
 - Horrible (`horrible`) : pointillés plus espacés
 - Non (`no`) : pointillé très espacés
 
-![](jpg/Légende-FR.jpg)
+![](https://github.com/OsmAnd-Rendering/Hiking/blob/main/legende/jpg/Légende-FR.jpg)
 
 ## Chemins, pistes agricoles et forestières type IGN
 
